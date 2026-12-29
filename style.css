@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+/*Navbar*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(22, 26, 35);
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+    padding: 18px 5%;
+    border-bottom: 1px solid rgb(42, 48, 64);
+
+}
+
+.navbar h1 {
+    color: white;
+    font-weight: 900;
+}
+
+.navbar h1 span {
+    color: #e63946;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+}
+
+.navbar ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.navbar button {
+    background-color: #e63946;
+    color: white;
+    padding: 20px 30px;
+    border: none;
+    font-size: 18px;
+    font-weight: 800;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*Banner*/
+.banner {
+    background-image: linear-gradient(rgba(15, 17, 23, 0.75), rgba(15, 17, 23, 0.85)), url("./photo-1503376780353-7e6692767b70.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100% 70%;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+
+}
+
+.banner .container h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.banner .container h1 span {
+    color: #e63946;
+}
+
+.banner .container p {
+    color: #cbd5e1;
+    font-size: 20px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.banner .container .btns {
+    display: flex;
+    gap: 20px;
+}
+
+.banner .container .btns .btn_l {
+    background-color: #e63946;
+    color: white;
+    padding: 20px 30px;
+    border: none;
+    font-size: 18px;
+    font-weight: 800;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.banner .container .btns .btn_r {
+    background-color: transparent;
+    color: white;
+    padding: 20px 30px;
+    border: 1px solid white;
+    font-size: 18px;
+    font-weight: 800;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*Featured*/
+.featured .container {
+    background-color: black;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+   padding: 70px 80px;
+    gap: 15px;
+
+}
+
+.featured .container .item {
+    background-color: #0f1117;
+    color: white;
+    transition-duration: 0.5s;
+}
+
+.featured .container .item img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.featured .container .item .content .par {
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px;
+    color: grey;
+}
+
+.featured .container .item .content .par1 {
+    color: gray;
+}
+
+.featured .container .item .price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.featured .container .item .content .price .price1 {
+    color: red;
+}
+
+.featured .container .item .content .price .b {
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.featured .container .item .content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.featured .container .item:hover {
+    transform: translateY(-10px);
+    box-shadow: 5px 5px 35px black;
+    border: 2px solid red;
+}
+
+/*Choose*/
+.choose {
+    background-color: #0f1117;
+    padding: 70px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.choose .header {
+    font-size: 40px;
+    font-weight: 900;
+    color: white;
+    text-align: center;
+}
+
+.choose .content {
+    color: gray;
+    text-align: center;
+}
+
+.choose .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.choose .container .item {
+    background-color: #1a1f2c;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    padding: 50px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+/* Contact */
+.contact {
+    background-color: #0f1117;
+    padding: 50px 40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.contact h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.contact p {
+    color: #cbd5e1;
+    text-align: center;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #1a1f2c;
+    padding: 35px;
+    width: 40%;
+    border-radius: 5px;
+}
+
+.contact form .box-inp {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact form .box-inp label {
+    color: #cbd5e1;
+}
+
+.contact form .box-inp input {
+    background-color: #12151e;
+    border: 1px solid #333c4d;
+    padding: 15px;
+    border-radius: 3px;
+    outline: none;
+    color: white;
+}
+
+.contact form .box-inp select {
+    background-color: #12151e;
+    border: 1px solid #333c4d;
+    color: #cbd5e1;
+    padding: 15px;
+    border-radius: 3px;
+    outline: none;
+}
+
+.contact form .box-inp textarea {
+    background-color: #12151e;
+    border: 1px solid #333c4d;
+    padding: 15px;
+    border-radius: 3px;
+    outline: none;
+    color: white;
+}
+
+.contact form button {
+    background-color: #e63946;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+/* footer*/
+footer {
+    text-align: center;
+    padding: 30px 40px;
+    background-color: #0c0e14;
+    border-top: 1px solid #333c4d;
+}
+
+footer p {
+    color: #cbd5e1;
+}
+
+@media (max-width:900px) {
+    .featured .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .choose .container  {
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .contact form {
+        width: 90%;
+    }
+}
+
+
+@media (max-width:500px) {
+    .featured .container {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 20px 40px;
+    }
+
+    .choose {
+        padding: 20px 40px;
+
+    }
+    .choose .container{
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+
+    .contact form {
+        width: 100%;
+    }
+}
